@@ -1,0 +1,11 @@
+Rank,Name,Email,Role,Usage Score,Active Days,Total AI Requests,Composer Requests,Chat Requests,Agent Requests,Cmd+K Usages,Tabs Shown,Tabs Accepted,Total Applies,Total Accepts,Total Rejects,AI Acceptance Rate (%),Lines Added (Total),Lines Added (AI-Accepted),Lines Deleted (Total),Lines Deleted (AI-Accepted),Subscription Requests,API Key Requests,Usage-Based Requests,Fast Premium Requests,Spend (Dollars),Bugbot Usages,Most Used Model,Client Version
+1,John Smith,john@company.com,member,1247.5,28,456,189,234,33,67,342,289,87,73,14,83.9,1543,1102,892,645,380,0,5,250,12.45,3,claude-3.5-sonnet,0.43.6
+2,Sarah Johnson,sarah@company.com,member,892.3,25,312,145,156,11,45,256,198,65,58,7,89.2,1204,876,543,398,290,0,0,180,8.92,2,gpt-4,0.43.6
+3,Mike Chen,mike@company.com,admin,634.1,22,198,89,98,11,34,189,145,42,38,4,90.5,987,654,321,234,180,15,0,120,5.67,1,claude-3.5-sonnet,0.43.5
+4,Emily Davis,emily@company.com,member,445.7,18,134,67,56,11,23,123,98,28,25,3,89.3,654,432,198,145,120,0,0,80,3.21,0,gpt-4,0.43.6
+5,Alex Rodriguez,alex@company.com,member,298.2,15,89,45,34,10,18,89,67,18,16,2,88.9,432,289,123,89,90,0,0,60,2.15,1,claude-3.5-sonnet,0.43.6
+6,Lisa Wong,lisa@company.com,member,187.4,12,67,34,23,10,15,67,45,12,11,1,91.7,289,198,89,67,60,0,0,40,1.87,0,gpt-4,0.43.5
+7,David Brown,david@company.com,member,124.8,10,45,23,18,4,12,45,34,8,7,1,87.5,198,134,67,45,45,0,0,30,1.24,0,claude-3.5-sonnet,0.43.6
+8,Jennifer Wilson,jennifer@company.com,member,89.3,8,34,18,12,4,9,34,23,6,5,1,83.3,134,89,45,34,30,0,0,20,0.89,0,gpt-4,0.43.6
+9,Robert Taylor,robert@company.com,member,67.2,7,23,12,8,3,6,23,18,4,4,0,100.0,89,67,23,18,20,0,0,15,0.67,0,claude-3.5-sonnet,0.43.5
+10,Maria Garcia,maria@company.com,member,45.6,5,18,9,6,3,4,18,12,3,3,0,100.0,67,45,18,12,15,0,0,10,0.45,0,gpt-4,0.43.6
